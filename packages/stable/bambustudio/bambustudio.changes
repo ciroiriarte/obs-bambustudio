@@ -1,4 +1,12 @@
 -------------------------------------------------------------------
+Tue Dec  8 17:04:08 UTC 2026 - Ciro Iriarte <ciro.iriarte+software@gmail.com>
+
+- Update to 2.9.2.65 (upstream v02.09.02.65, stable)
+  * Release notes: https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65
+  * Regenerate bundled dependency sources from upstream deps/
+  * Pin bambulab/wxWidgets at 988b1d16116b
+
+-------------------------------------------------------------------
 Tue Nov 24 16:14:45 UTC 2026 - Ciro Iriarte <ciro.iriarte+software@gmail.com>
 
 - Update to 2.9.2.62 (upstream v02.09.02.62, stable)
